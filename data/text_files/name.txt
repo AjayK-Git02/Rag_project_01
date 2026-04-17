@@ -1,0 +1,1 @@
+My name is Ajay kumar , i learn the RAG , which means Retrieval Augmented Generation , and i am happy to learn this topic, and i am also learing the ;langchain, which is a framework for building applications with language models.
